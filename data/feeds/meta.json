@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:09:10Z",
+ "generated_at": "2026-12-28T13:03:19Z",
  "kinds": {
   "grants": {
    "sources": {
@@ -8,40 +8,40 @@
      "count": 20,
      "kept": 20,
      "error": null,
-     "seconds": 15.5
+     "seconds": 16.6
     },
     "nsf": {
      "ok": true,
      "count": 24,
      "kept": 24,
      "error": null,
-     "seconds": 0.1
+     "seconds": 0.3
     },
     "grants.gov": {
      "ok": true,
      "count": 250,
      "kept": 250,
      "error": null,
-     "seconds": 0.5
+     "seconds": 1.0
     },
     "eu-funding-tenders": {
-     "ok": false,
-     "count": 0,
-     "kept": 0,
-     "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
-     "seconds": 30.4
+     "ok": true,
+     "count": 300,
+     "kept": 300,
+     "error": null,
+     "seconds": 4.8
     },
     "fundsforngos": {
-     "ok": false,
-     "count": 0,
-     "kept": 0,
-     "error": "HTTPError('403 Client Error: Forbidden for url: https://www.fundsforngos.org/feed/')",
-     "seconds": 15.1
+     "ok": true,
+     "count": 7,
+     "kept": 7,
+     "error": null,
+     "seconds": 0.1
     }
    },
-   "total": 619,
+   "total": 615,
    "new_today": 1,
-   "updated": "2026-12-27"
+   "updated": "2026-12-28"
   },
   "jobs": {
    "sources": {
@@ -50,26 +50,26 @@
      "count": 335,
      "kept": 267,
      "error": null,
-     "seconds": 103.8
+     "seconds": 100.9
     },
     "nature-careers": {
      "ok": true,
      "count": 400,
-     "kept": 325,
+     "kept": 327,
      "error": null,
-     "seconds": 25.1
+     "seconds": 27.1
     },
     "insidehighered": {
      "ok": true,
      "count": 400,
-     "kept": 308,
+     "kept": 326,
      "error": null,
-     "seconds": 24.8
+     "seconds": 29.2
     }
    },
-   "total": 1800,
-   "new_today": 83,
-   "updated": "2026-12-27"
+   "total": 1758,
+   "new_today": 103,
+   "updated": "2026-12-28"
   }
  }
 }
