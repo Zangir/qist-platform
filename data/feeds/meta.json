@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T12:46:48Z",
+ "generated_at": "2027-01-02T11:28:03Z",
  "kinds": {
   "grants": {
    "sources": {
@@ -8,68 +8,68 @@
      "count": 20,
      "kept": 20,
      "error": null,
-     "seconds": 18.8
+     "seconds": 17.2
     },
     "nsf": {
      "ok": true,
-     "count": 25,
-     "kept": 25,
+     "count": 26,
+     "kept": 26,
      "error": null,
-     "seconds": 0.2
+     "seconds": 0.3
     },
     "grants.gov": {
      "ok": true,
      "count": 250,
      "kept": 250,
      "error": null,
-     "seconds": 1.2
+     "seconds": 0.8
     },
     "eu-funding-tenders": {
      "ok": true,
      "count": 300,
      "kept": 300,
      "error": null,
-     "seconds": 6.7
+     "seconds": 5.3
     },
     "fundsforngos": {
      "ok": true,
      "count": 7,
      "kept": 7,
      "error": null,
-     "seconds": 0.2
+     "seconds": 0.1
     }
    },
-   "total": 610,
+   "total": 587,
    "new_today": 1,
-   "updated": "2027-01-01"
+   "updated": "2027-01-02"
   },
   "jobs": {
    "sources": {
     "jobs.ac.uk": {
      "ok": true,
-     "count": 330,
+     "count": 331,
      "kept": 262,
      "error": null,
-     "seconds": 110.0
+     "seconds": 97.7
     },
     "nature-careers": {
      "ok": true,
      "count": 400,
-     "kept": 334,
+     "kept": 337,
      "error": null,
-     "seconds": 26.7
+     "seconds": 24.5
     },
     "insidehighered": {
      "ok": true,
      "count": 400,
-     "kept": 290,
+     "kept": 319,
      "error": null,
-     "seconds": 27.7
+     "seconds": 27.6
     }
    },
-   "total": 1593,
-   "new_today": 107,
-   "updated": "2027-01-01"
+   "total": 1475,
+   "new_today": 88,
+   "updated": "2027-01-02"
   }
  }
 }
